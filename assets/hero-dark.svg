@@ -33,7 +33,7 @@
   <!-- 顶栏档案号与状态 -->
   <text x="30" y="34" class="mono" font-size="12" font-weight="600" letter-spacing="1.2" fill="#ab9c8b">LIBRARY CARD · NO.0720</text>
   <circle cx="754" cy="29.5" r="4.2" fill="#4fb272" class="dot"/>
-  <text x="767" y="34" class="sans" font-size="12.5" font-weight="600" fill="#f5ede0">白日整理书架</text>
+  <text x="767" y="34" class="sans" font-size="12.5" font-weight="600" fill="#f5ede0">深夜营业中</text>
 
   <!-- 主标题与副标题 -->
   <text x="30" y="84" class="sans" font-size="32" font-weight="700" fill="#f5ede0">季怡 <tspan font-weight="400" fill="#e3b86e">/</tspan> Aston-x</text>
