@@ -1,25 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 198" width="860" height="198" role="img" aria-label="旧书店借书卡">
-  <style>
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace; }
-    @keyframes pulse { 0%,100%{opacity:1;} 50%{opacity:.3;} }
-    .dot { animation: pulse 1.8s ease-in-out infinite; }
-  </style>
-  <rect x="0" y="0" width="860" height="198" rx="10" fill="#1c1917"/>
-  <rect x="14" y="14" width="832" height="170" rx="5" fill="none" stroke="#30363d" stroke-width="1.5"/>
-  <line x1="14" y1="54" x2="846" y2="54" stroke="#30363d" stroke-width="1"/>
-  <line x1="14" y1="146" x2="846" y2="146" stroke="#30363d" stroke-width="1"/>
-  <text x="32" y="39" class="mono" font-size="13" font-weight="600" fill="#a8a29e">LIBRARY CARD · 旧书店借阅档案 NO.0720</text>
-  <circle cx="696" cy="34" r="5" fill="#3fb950" class="dot"/>
-  <text x="710" y="39" class="mono" font-size="13" font-weight="600" fill="#f5efe6">白日整理书架</text>
-  <text x="32" y="99" font-size="38" font-weight="700" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" fill="#f5efe6">季怡 / Aston-x</text>
-  <text x="32" y="129" font-size="15" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" fill="#a8a29e">白天写东西，晚上收拾摊子 · 店长许杏玖代班中</text>
-  <g transform="translate(718, 69) rotate(-7)">
-    <rect x="0" y="0" width="98" height="60" rx="6" fill="none" stroke="#f472b6" stroke-width="2.4" opacity="0.9"/>
-    <rect x="5" y="5" width="88" height="50" rx="3" fill="none" stroke="#f472b6" stroke-width="1" opacity="0.65"/>
-    <text x="49" y="27" text-anchor="middle" font-size="13" font-weight="700" fill="#f472b6">店长代班</text>
-    <text x="49" y="46" text-anchor="middle" font-size="15" font-weight="700" fill="#f472b6">许杏玖</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 166" width="880" height="166" role="img" aria-label="旧书店借书卡">
+  <defs>
+    <style>
+      .sans { font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace; }
+      @keyframes pulse { 0%,100%{opacity:1;} 50%{opacity:.38;} }
+      .dot { animation: pulse 2.2s ease-in-out infinite; }
+    </style>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#211c18"/>
+      <stop offset="100%" stop-color="#171311"/>
+    </linearGradient>
+    <linearGradient id="heroGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e3b86e" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e3b86e" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#e3b86e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="878" height="164" rx="14" fill="url(#heroBg)" stroke="#453a30" stroke-width="1"/>
+  <rect x="12" y="12" width="856" height="142" rx="9" fill="none" stroke="#3a3027" stroke-width="1"/>
+  <rect x="12" y="45" width="856" height="1" fill="url(#heroGlow)"/>
+  <line x1="12" y1="122" x2="868" y2="122" stroke="#3a3027" stroke-width="1"/>
+
+  <!-- 复古四角装饰 -->
+  <g fill="none" stroke="#c9a05d" stroke-width="1.6" stroke-linecap="square" opacity="0.65">
+    <path d="M 12 24 L 12 12 L 24 12"/>
+    <path d="M 856 12 L 868 12 L 868 24"/>
+    <path d="M 12 142 L 12 154 L 24 154"/>
+    <path d="M 856 154 L 868 154 L 868 142"/>
   </g>
-  <text x="32" y="171" class="mono" font-size="13" fill="#a8a29e">状态：<tspan font-weight="600" fill="#f5efe6">精力满满 · 刚理完书架</tspan></text>
-  <text x="470" y="171" class="mono" font-size="13" fill="#a8a29e">馆藏：<tspan font-weight="600" fill="#f5efe6">7 册</tspan></text>
-  <text x="690" y="171" class="mono" font-size="13" fill="#a8a29e">星标：<tspan font-weight="600" fill="#f5efe6">8</tspan></text>
+
+  <!-- 顶栏档案号与状态 -->
+  <text x="30" y="34" class="mono" font-size="12" font-weight="600" letter-spacing="1.2" fill="#ab9c8b">LIBRARY CARD · NO.0720</text>
+  <circle cx="754" cy="29.5" r="4.2" fill="#4fb272" class="dot"/>
+  <text x="767" y="34" class="sans" font-size="12.5" font-weight="600" fill="#f5ede0">白日整理书架</text>
+
+  <!-- 主标题与副标题 -->
+  <text x="30" y="84" class="sans" font-size="32" font-weight="700" fill="#f5ede0">季怡 <tspan font-weight="400" fill="#e3b86e">/</tspan> Aston-x</text>
+  <text x="30" y="108" class="sans" font-size="13.5" fill="#ab9c8b">白天写东西，晚上收拾摊子 · 柜台由黑猫娘许杏玖代班</text>
+
+  <!-- 朱砂双框印章 -->
+  <g transform="translate(744, 57) rotate(-6)">
+    <rect x="0" y="0" width="96" height="54" rx="5" fill="#cb4d57" fill-opacity="0.08" stroke="#cb4d57" stroke-width="2"/>
+    <rect x="4" y="4" width="88" height="46" rx="3" fill="none" stroke="#cb4d57" stroke-width="0.9" opacity="0.72"/>
+    <text x="48" y="24" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" letter-spacing="2" fill="#cb4d57">店长代班</text>
+    <text x="48" y="42" text-anchor="middle" class="sans" font-size="14" font-weight="700" letter-spacing="3" fill="#cb4d57">许杏玖</text>
+  </g>
+
+  <!-- 底部档案数据 -->
+  <text x="30" y="143" class="sans" font-size="12.5" fill="#ab9c8b">状态 <tspan font-weight="600" fill="#f5ede0">精力满满 · 刚理完书架</tspan></text>
+  <text x="546" y="143" class="sans" font-size="12.5" fill="#ab9c8b">馆藏 <tspan class="mono" font-weight="700" fill="#e3b86e">7</tspan> 册</text>
+  <text x="738" y="143" class="sans" font-size="12.5" fill="#ab9c8b">星标 <tspan class="mono" font-weight="700" fill="#e3b86e">8</tspan> 颗</text>
 </svg>
