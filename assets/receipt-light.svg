@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 278" width="300" height="278" role="img" aria-label="旧书店结算小票">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace; }
+  </style>
+  <rect width="300" height="278" fill="#ffffff"/>
+  <polygon points="10,10 24,4 38,10 52,4 66,10 80,4 94,10 108,4 122,10 136,4 150,10 164,4 178,10 192,4 206,10 220,4 234,10 248,4 262,10 276,4 290,10 290,264 276,270 262,264 248,270 234,264 220,270 206,264 192,270 178,264 164,270 150,264 136,270 122,264 108,270 94,264 80,270 66,264 52,270 38,264 24,270 10,264" fill="#faf7f0" stroke="#d6d3d1" stroke-width="1"/>
+  <g class="mono" fill="#292524" font-size="12">
+    <text x="150" y="34" text-anchor="middle" font-weight="700" font-size="14">旧书店深夜结算小票</text>
+    <text x="150" y="51" text-anchor="middle" fill="#78716c" font-size="11.5">ASTON-X · BOOKSHOP</text>
+    <line x1="26" y1="62" x2="274" y2="62" stroke="#a8a29e" stroke-dasharray="3 3"/>
+    <text x="28" y="84">馆藏仓库</text><text x="272" y="84" text-anchor="end" font-weight="700">7</text>
+    <text x="28" y="105">收获星标</text><text x="272" y="105" text-anchor="end" font-weight="700">8</text>
+    <text x="28" y="126">进店关注</text><text x="272" y="126" text-anchor="end" font-weight="700">3</text>
+    <text x="28" y="147">建店天数</text><text x="272" y="147" text-anchor="end" font-weight="700">158 天</text>
+    <text x="28" y="168">最近理架</text><text x="272" y="168" text-anchor="end" font-weight="700">今天</text>
+    <line x1="26" y1="181" x2="274" y2="181" stroke="#a8a29e" stroke-dasharray="3 3"/>
+    <text x="28" y="203" font-weight="700">应付金额</text>
+    <text x="272" y="203" text-anchor="end" font-weight="700" fill="#be123c">1 颗 Star</text>
+    <g transform="translate(74, 216)" fill="#292524">
+      <rect x="0" y="0" width="3" height="24"/><rect x="6" y="0" width="1" height="24"/><rect x="9" y="0" width="4" height="24"/><rect x="16" y="0" width="2" height="24"/><rect x="20" y="0" width="1" height="24"/><rect x="24" y="0" width="5" height="24"/><rect x="31" y="0" width="2" height="24"/><rect x="36" y="0" width="3" height="24"/><rect x="41" y="0" width="1" height="24"/><rect x="45" y="0" width="4" height="24"/><rect x="51" y="0" width="2" height="24"/><rect x="56" y="0" width="3" height="24"/><rect x="61" y="0" width="1" height="24"/><rect x="65" y="0" width="5" height="24"/><rect x="72" y="0" width="2" height="24"/><rect x="77" y="0" width="3" height="24"/><rect x="82" y="0" width="2" height="24"/><rect x="87" y="0" width="4" height="24"/><rect x="93" y="0" width="1" height="24"/><rect x="97" y="0" width="3" height="24"/><rect x="102" y="0" width="5" height="24"/><rect x="110" y="0" width="2" height="24"/><rect x="114" y="0" width="3" height="24"/><rect x="120" y="0" width="1" height="24"/><rect x="123" y="0" width="4" height="24"/><rect x="130" y="0" width="2" height="24"/><rect x="134" y="0" width="3" height="24"/><rect x="140" y="0" width="4" height="24"/>
+    </g>
+    <text x="150" y="254" text-anchor="middle" fill="#78716c" font-size="11.5">谢谢光临 · 欢迎常来</text>
+  </g>
+</svg>
